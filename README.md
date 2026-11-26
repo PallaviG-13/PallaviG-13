@@ -1,18 +1,20 @@
-\<h1 align="center">Hi 👋, I'm Pallavi G\</h1>
-\<h3 align="center">Data Analyst | BI Analyst | Power BI | SQL | Python\</h3>
+<h1 align="center">Hi 👋, I'm Pallavi G</h1>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?size=22&duration=4000&color=F778A1&center=true&vCenter=true&width=650&lines=Data+Analyst;BI+Analyst;Power+BI+Developer;SQL+%7C+Python+%7C+Power+BI;Building+Data-Driven+Solutions+%F0%9F%93%8A;Always+Learning+%F0%9F%93%9A](https://readme-typing-svg.herokuapp.com?size=22\&duration=4000\&color=F778A1\&center=true\&vCenter=true\&width=650\&lines=Data+Analyst;BI+Analyst;Power+BI+Developer;SQL+%7C+Python+%7C+Power+BI;Building+Data-Driven+Solutions+%F0%9F%93%8A;Always+Learning+%F0%9F%93%9A)" />
-\</p>
+<h3 align="center">Data Analyst | BI Analyst | Power BI | SQL | Python</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=4000&color=F778A1&center=true&vCenter=true&width=650&lines=Data+Analyst;BI+Analyst;Power+BI+Developer;SQL+%7C+Python+%7C+Power+BI;Building+Data-Driven+Solutions+%F0%9F%93%8A;Always+Learning+%F0%9F%93%9A" />
+</p>
 
 ---
 
-### 🔗 Connect with me
+## 🔗 Connect with me
 
-\<div align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/pallavi-g-71b47a236/](https://www.linkedin.com/in/pallavi-g-71b47a236/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-\</div>
+<p align="left">
+  <a href="https://www.linkedin.com/in/pallavi-g-71b47a236/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
 
 ---
 
@@ -32,37 +34,37 @@
 
 ### 📊 Business Intelligence & Visualization
 
-\<div>
-&#x20; \<img src="[https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/powerbi.svg](https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/powerbi.svg)" height="40"/>
-&#x20; \<img width="12"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/tableau.svg](https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/tableau.svg)" height="40"/>
-&#x20; \<img width="12"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/qlik.svg](https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/qlik.svg)" height="40"/>
-\</div>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/powerbi.svg" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/tableau.svg" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/qlik.svg" height="40" />
+</p>
 
 **Power BI • Qlik Sense • Tableau • KPI Dashboards • Data Visualization • Reporting**
 
 ### 🐍 Programming & Data Analysis
 
-\<div>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" height="40"/>
-&#x20; \<img width="12"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg)" height="40"/>
-&#x20; \<img width="12"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg)" height="40"/>
-&#x20; \<img width="12"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg)" height="40"/>
-\</div>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="40" />
+</p>
 
 **Python • Pandas • NumPy • Matplotlib • Seaborn • Data Cleaning • Exploratory Data Analysis**
 
 ### 🗄️ SQL & Databases
 
-\<div>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)" height="40"/>
-&#x20; \<img width="12"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg)" height="40"/>
-\</div>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" />
+</p>
 
 **SQL • MySQL • Joins • CTEs • Subqueries • Window Functions • Stored Procedures**
 
@@ -72,15 +74,15 @@
 
 ### 🔧 Tools
 
-\<div>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" height="40"/>
-&#x20; \<img width="12"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" height="40"/>
-&#x20; \<img width="12"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg)" height="40"/>
-&#x20; \<img width="12"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg)" height="40"/>
-\</div>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" />
+</p>
 
 **Git • GitHub • VS Code • Jupyter Notebook**
 
@@ -153,29 +155,10 @@
 ## 📊 What I Work With
 
 ```text
-Data Analysis       → Python | Pandas | NumPy | Excel
+Data Analysis         → Python | Pandas | NumPy | Excel
 Business Intelligence → Power BI | Qlik Sense | Tableau
-Databases           → SQL | MySQL
-Data Transformation → Power Query | ETL
-Visualization       → Dashboards | KPIs | Reports
-Automation          → Python | APIs | Reporting Automation
-Development Tools   → Git | GitHub | VS Code | Jupyter
-```
-
----
-
-## ✨ Quote
-
-\<p align="center">
-&#x20; \<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=radical)" />
-\</p>
-
----
-
-### 🎉 Thanks for visiting!
-
-⭐ Feel free to explore my repositories and projects.
-
-\<p align="center">
-&#x20; \<b>Turning data into insights, one project at a time 📊\</b>
-\</p>
+Databases             → SQL | MySQL
+Data Transformation   → Power Query | ETL
+Visualization         → Dashboards | KPIs | Reports
+Automation            → Python | APIs | Reporting Automation
+Development Tools     → Git | GitHub | VS Code | Jupyter
